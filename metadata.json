@@ -1,0 +1,6 @@
+{
+  "name": "Loan Recovery Companion",
+  "description": "Banking collection and loan recovery field companion with site visits tracking, location route optimization, and client profile management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
